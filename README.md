@@ -1,3 +1,6 @@
+<img width="1238" height="658" alt="Screenshot 2026-04-17 211323" src="https://github.com/user-attachments/assets/1bce6bad-644d-409e-a092-49b2a1e78640" />
+<img width="1175" height="582" alt="Screenshot 2026-04-17 211248" src="https://github.com/user-attachments/assets/fca4032c-7f99-42ba-9059-313fa305b661" />
+<img width="1812" height="634" alt="Screenshot 2026-04-17 211138" src="https://github.com/user-attachments/assets/a2e8a274-7c9b-4383-9eec-25ab53ee8879" />
 📊 Excel Dashboards Repository
 🔎 Overview
 This repository contains a collection of Excel dashboards designed to deliver actionable insights into sales, customer behavior, and operational performance. Each dashboard leverages advanced Excel features—pivot tables, charts, slicers, and formulas—to transform raw datasets into clear, interactive reports.
